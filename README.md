@@ -24,6 +24,7 @@
 
 - `ui-ux-pro-max`: [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill), MIT.
 - `frontend-design`: [anthropics/skills](https://github.com/anthropics/skills/tree/main/skills/frontend-design) от Anthropic, Apache 2.0.
+- `surgical-senior`: переработка [Ponytail](https://github.com/DietrichGebert/ponytail) и [правил по мотивам Карпати](https://github.com/multica-ai/andrej-karpathy-skills), оба MIT.
 
 ## Как начать проект
 
