@@ -20,6 +20,8 @@
 | `.claude/hooks`, `.claude/settings.json` | Форматирование файла после каждой правки |
 | Остальное в `docs/` | Заготовки документов: заголовки и пояснение, что туда писать |
 
+Навык `ui-ux-pro-max` чужой: [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill), лицензия MIT, её текст лежит в папке навыка.
+
 ## Как начать проект
 
 1. Скопируй содержимое `template/` в пустую папку проекта:
