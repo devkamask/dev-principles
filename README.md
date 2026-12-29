@@ -20,7 +20,10 @@
 | `.claude/hooks`, `.claude/settings.json` | Форматирование файла после каждой правки |
 | Остальное в `docs/` | Заготовки документов: заголовки и пояснение, что туда писать |
 
-Навык `ui-ux-pro-max` чужой: [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill), лицензия MIT, её текст лежит в папке навыка.
+Чужие навыки, текст лицензии лежит в папке каждого:
+
+- `ui-ux-pro-max`: [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill), MIT.
+- `frontend-design`: [anthropics/skills](https://github.com/anthropics/skills/tree/main/skills/frontend-design) от Anthropic, Apache 2.0.
 
 ## Как начать проект
 
